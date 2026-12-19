@@ -22,6 +22,9 @@ It needs 64-bit Windows 11, or Windows 10 version 1903 or later, and no administ
 ### VirusTotal scan
 
 <!-- scan -->
+[![VirusTotal result for v1.0](docs/virustotal/v1.0.png)](https://www.virustotal.com/gui/file/37c6f64d6c0b60c33a9392954de24feae0cffeaafac3e781bfb957030c45b75c)
+
+v1.0, [live report](https://www.virustotal.com/gui/file/37c6f64d6c0b60c33a9392954de24feae0cffeaafac3e781bfb957030c45b75c)
 <!-- /scan -->
 
 ## Good to know
