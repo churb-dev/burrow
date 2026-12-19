@@ -1,0 +1,4 @@
+# Attach the built installer to a GitHub release instead.
+*.exe
+tests/data/
+tests/shots/
